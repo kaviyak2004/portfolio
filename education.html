@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Education — Kaviya K</title>
+  
+  <style>
+    body {
+      font-family: "Inter", Arial, sans-serif;
+      background: #0f1724;
+      color: #e6eef8;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background: rgba(255,255,255,0.05);
+      padding: 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    header h1 {
+      font-size: 32px;
+      margin: 0;
+      font-weight: 700;
+    }
+    nav a {
+      color: #98a0b3;
+      margin: 0 12px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 18px;
+      transition: color 0.2s;
+    }
+    nav a:hover { color: #6ee7b7; }
+
+    section {
+      padding: 60px 20px;
+      max-width: 800px;
+      margin: auto;
+    }
+    section h2 {
+      font-size: 32px;
+      margin-bottom: 40px;
+      text-align: center;
+      font-weight: 700;
+    }
+
+    /* Timeline style */
+    .timeline {
+      position: relative;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+    .timeline::before {
+      content: "";
+      position: absolute;
+      left: 20px;
+      top: 0;
+      bottom: 0;
+      width: 3px;
+      background: #6ee7b7;
+    }
+    .timeline-item {
+      position: relative;
+      margin: 20px 0;
+      padding-left: 50px;
+    }
+    .timeline-item::before {
+      content: "";
+      position: absolute;
+      left: 12px;
+      top: 8px;
+      width: 16px;
+      height: 16px;
+      background: #60a5fa;
+      border-radius: 50%;
+      border: 2px solid #fff;
+    }
+    .timeline-item .card {
+      background: rgba(255,255,255,0.04);
+      border-radius: 10px;
+      padding: 20px;
+      box-shadow: 0 6px 16px rgba(0,0,0,0.4);
+      transition: transform .2s;
+    }
+    .timeline-item .card:hover {
+      transform: translateY(-6px);
+    }
+    .timeline-item strong {
+      font-size: 20px;
+      color: #6ee7b7;
+    }
+    .timeline-item p {
+      margin: 6px 0 0;
+      font-size: 16px;
+      color: #cfd6e1;
+    }
+
+    footer {
+      margin-top: 50px;
+      padding: 20px;
+      font-size: 14px;
+      color: #98a0b3;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>KAVIYA K</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="projects.html">Projects</a>
+      <a href="skills.html">Skills</a>
+      <a href="education.html">Education</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <section>
+    <h2>Education</h2>
+    <ul class="timeline">
+      <li class="timeline-item">
+        <div class="card">
+          <strong>B.E (CSE)</strong> — Government College of Engineering, Erode (2022–2026)  
+          <p>CGPA: <b>8.81</b></p>
+        </div>
+      </li>
+      <li class="timeline-item">
+        <div class="card">
+          <strong>HSE</strong> — Fatima Girls Hr. Sec. School, Salem (2022)  
+          <p>Percentage: <b>92%</b></p>
+        </div>
+      </li>
+      <li class="timeline-item">
+        <div class="card">
+          <strong>SSLC</strong> — Fatima Girls Hr. Sec. School, Salem (2020)  
+          <p>Percentage: <b>89%</b></p>
+        </div>
+      </li>
+    </ul>
+  </section>
+
+  <footer>© 2025 Kaviya K — Portfolio</footer>
+</body>
+</html>

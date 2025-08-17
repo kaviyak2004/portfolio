@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects — Kaviya K</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body {
+      font-family: "Inter", Arial, sans-serif;
+      background: #0f1724;
+      color: #e6eef8;
+      margin: 0;
+      padding: 0;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    header {
+      background: rgba(255,255,255,0.05);
+      padding: 16px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    header h1 {
+      font-size: 28px;
+      margin: 0;
+      font-weight: 700;
+    }
+    nav a {
+      color: #98a0b3;
+      margin: 0 10px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 16px;
+      transition: color 0.2s;
+    }
+    nav a:hover { color: #6ee7b7; }
+
+    main {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 20px;
+      text-align: center;
+    }
+    h2 {
+      font-size: 28px;
+      margin-bottom: 20px;
+    }
+
+    /* Projects Grid - 1 row, 4 columns */
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+      width: 100%;
+      max-width: 1300px;
+      margin: 0 auto;
+    }
+    .project-card {
+      background: rgba(255, 255, 255, 0.05);
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 6px 16px rgba(0,0,0,0.4);
+      transition: transform .2s;
+      display: flex;
+      flex-direction: column;
+    }
+    .project-card:hover { transform: translateY(-6px); }
+    .project-card img {
+      width: 100%;
+      height: 180px; /* full size image */
+      object-fit: cover;
+    }
+    .project-card .content {
+      padding: 14px;
+      flex: 1;
+    }
+    .project-card h3 {
+      margin: 0 0 8px 0;
+      font-size: 16px;
+      font-weight: 700;
+      color: #fff;
+    }
+    .project-card p {
+      font-size: 13px;
+      color: #cfd6e1;
+      line-height: 1.4;
+    }
+
+    footer {
+      padding: 14px;
+      font-size: 14px;
+      color: #98a0b3;
+      text-align: center;
+      background: rgba(255,255,255,0.03);
+    }
+
+    /* Responsive: on small screens stack into 2x2 */
+    @media (max-width: 1024px) {
+      .projects-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+    @media (max-width: 600px) {
+      .projects-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>KAVIYA K</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="projects.html">Projects</a>
+      <a href="skills.html">Skills</a>
+      <a href="education.html">Education</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Featured Projects</h2>
+    <div class="projects-grid">
+      <div class="project-card">
+        <img src="student.png" alt="Student Management System">
+        <div class="content">
+          <h3>Student Management System</h3>
+          <p>CRUD app using Spring Boot, JSP, MySQL with admin dashboards.</p>
+        </div>
+      </div>
+      <div class="project-card">
+        <img src="quiz.png" alt="Quiz System">
+        <div class="content">
+          <h3>Quiz Management System</h3>
+          <p>Category quizzes (Java, Python) with timer, scoring & leaderboard.</p>
+        </div>
+      </div>
+      <div class="project-card">
+        <img src="website.png" alt="E-commerce Website">
+        <div class="content">
+          <h3>E-commerce Website</h3>
+          <p>Shopping site with product catalog & cart using HTML, CSS, JS.</p>
+        </div>
+      </div>
+      <div class="project-card">
+        <img src="dog.png" alt="Image Classification">
+        <div class="content">
+          <h3>Image Classification</h3>
+          <p>AI model with TensorFlow, Keras, OpenCV for real-time prediction.</p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer>© 2025 Kaviya K — Portfolio</footer>
+</body>
+</html>
